@@ -1,0 +1,92 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Zarayda Groenhart//ICS Generator//NL
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:2ce4eff1-2ff8-482a-b160-7e450a5a23cf@zaraydagroenhart
+DTSTAMP:20260305T102127Z
+DTSTART;TZID=Europe/Amsterdam:20260330T100000
+DTEND;TZID=Europe/Amsterdam:20260330T113000
+SUMMARY:PowerSessie 1 - Ontdek de kracht van je Signature Story - dat ENE s
+ impele verhaal waarmee je meteen vertrouwen\, liefde en KLANTEN creëert.
+DESCRIPTION:Er is een simpel\, krachtig verhaal dat meteen de deur opent na
+ ar MEER. Een verhaal dat maakt dat mensen kunnen voelen: ik vind haar tof 
+ en ik wil van haar kopen!! Zelfs als ze je nog nooit eerder online voorbij
+  zagen komen. Je ontdekt in deze sessie wat jouw Signature Story is\, je k
+ rijgt een krachtig invul script waarmee we jouw verhaal in 10 minuten schr
+ ijven (of vertellen op video). En met dit verhaal trekken we TIJDENS de se
+ ssie een nieuwe klant of samenwerking voor je aan.
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f0eb9aa5-8f7d-4d50-8bdd-90142cc1979f@zaraydagroenhart
+DTSTAMP:20260305T102127Z
+DTSTART;TZID=Europe/Amsterdam:20260330T143000
+DTEND;TZID=Europe/Amsterdam:20260330T153000
+SUMMARY:PowerSessie 2 - Welk Verhaal Vertel Je Waar? Ontdek je Ideale Platf
+ orm
+DESCRIPTION:Weleens het gevoel gehad te verzuipen in alle opties\, alle mog
+ elijkheden als het gaat om zichtbaar moeten zijn en je bedrijf ermee groei
+ en? Na deze sessie niet meer! Ik help je in deze sessie het voor jou Ideal
+ e Platform kiezen (Instagram\, LinkedIn\, TikTok of Facebook) plus je krij
+ gt de invul scripts + door mij uitgewerkte planning voor jou om in 10 min 
+ per dag een nieuwe droomklant of samenwerking te manifesteren.
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:11418347-0d40-4145-8d5c-71bcfdd062c0@zaraydagroenhart
+DTSTAMP:20260305T102127Z
+DTSTART;TZID=Europe/Amsterdam:20260331T100000
+DTEND;TZID=Europe/Amsterdam:20260331T120000
+SUMMARY:PowerSessie 3 - Het Geheim van Verhalen die zorgen dat je 10.000 eu
+ ro maanden in je business draait terwijl je ook genoeg tijd hebt voor jeze
+ lf en je gezin
+DESCRIPTION:De juiste verhalen zijn PORTALEN en ik zie nog altijd bijna nie
+ mand deze simpele\, krachtige verhalen vertellen. Terwijl ze al jaren de a
+ bsolute gamechanger zijn in mijn eigen bedrijf (waar ik jaarlijks meer dan
+  1 mln euro draai met een 24-urige werkweek) en de ondernemers die echt le
+ kker draaien deze simpele\, authentieke verhalen al jaren voor hen laten w
+ erken. Jij kan dat na deze sessie ook (het gaat je verbazen hoe LEUK EN SI
+ MPEL je deze stories meteen kan gaan vertellen!). Tijdens de sessie krijg 
+ je de PDF waarin ik deze verhalen al helemaal voor je heb uitgewerkt (je h
+ oeft ze alleen nog maar in te vullen) en ook krijg je een super intiem kij
+ kje achter de schermen van mijn bedrijf waar je precies ziet welke omzet g
+ elinkt is aan welk verhalen en hoe dat precies werkt (zodat je\, zelfs als
+  je net beginnend bent\, deze strategie kan kopiëren).
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:13661c75-2243-47ec-8b49-c7eb4bca5788@zaraydagroenhart
+DTSTAMP:20260305T102127Z
+DTSTART;TZID=Europe/Amsterdam:20260401T100000
+DTEND;TZID=Europe/Amsterdam:20260401T113000
+SUMMARY:PowerSessie 4 - STOP met het vertellen van deze verhalen als je loy
+ ale\, beter betalende klanten wil
+DESCRIPTION:Ik zie ontzettend veel coaches\, ondernemers en business owners
+  dingen delen waarmee je ongewild en zonder dat je het doorhebt\, de beste
+  klanten uit je branche afstoot. Na deze sessie weet je precies wat je wel
+  en niet vertelt om een MAGNEET te worden voor de fijnste\, loyaalste\, be
+ st betalende klanten uit je branche. Zin om die best betalende klanten in 
+ je branche bloedenthousiast te maken om je klant te worden en blijven? Ook
+  als je net begint? Dan is deze sessie een must watch voor je! In de sessi
+ e krijg je van mij een PDF met de #winning stories + de do’s & don’t om di
+ e mensen aan te trekken.
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+END:VCALENDAR
